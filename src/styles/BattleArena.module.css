@@ -1,0 +1,50 @@
+.battleArena {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background: linear-gradient(135deg, rgba(20, 20, 40, 0.6), rgba(30, 30, 60, 0.6));
+    border: 2px solid rgba(139, 92, 246, 0.3);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+.cardGrid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.cardGrid > * {
+    flex: 0 0 auto;
+    max-width: 120px;
+}
+
+.cardCounter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.counterLabel {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    color: #a78bfa;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.counterValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ec4899;
+    text-shadow: 0 0 15px rgba(236, 72, 153, 0.6);
+}

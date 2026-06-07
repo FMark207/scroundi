@@ -1,0 +1,51 @@
+.equipmentBay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.equipmentSlot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    background: linear-gradient(135deg, rgba(167, 139, 250, 0.15), rgba(236, 72, 153, 0.15));
+    border: 2px solid rgba(236, 72, 153, 0.5);
+    border-radius: 12px;
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 300px;
+    box-shadow: 
+        0 8px 32px rgba(236, 72, 153, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.slotLabel {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    color: #ec4899;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-shadow: 0 0 15px rgba(236, 72, 153, 0.6);
+}
+
+.equipmentImage {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid rgba(236, 72, 153, 0.5);
+    box-shadow: 0 8px 24px rgba(236, 72, 153, 0.3);
+    max-height: 200px;
+}
+
+.emptySlot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+    color: rgba(167, 139, 250, 0.5);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}

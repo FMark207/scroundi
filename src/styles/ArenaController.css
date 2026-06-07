@@ -1,0 +1,84 @@
+.arenaController {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #16213e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.arenaController::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.arenaController > * {
+    position: relative;
+    z-index: 1;
+}
+
+.heroStatus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vitalityContainer {
+    width: 100%;
+    max-width: 600px;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(59, 130, 246, 0.15));
+    border: 2px solid rgba(139, 92, 246, 0.5);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 
+        0 8px 32px rgba(139, 92, 246, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.vitalityLabel {
+    margin: 0 0 1rem 0;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    color: #a78bfa;
+    text-shadow: 0 0 20px rgba(167, 139, 250, 0.6);
+    font-weight: 700;
+}
+
+.vitalityBar {
+    width: 100%;
+    height: 24px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(139, 92, 246, 0.5);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+
+.vitalityFill {
+    height: 100%;
+    background: linear-gradient(90deg, #8b5cf6 0%, #ec4899 100%);
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: width 0.4s ease;
+}
+
+.vitalityText {
+    display: block;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: #d8b4fe;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
